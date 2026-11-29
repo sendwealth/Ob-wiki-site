@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 created: 2026-05-04
-updated: 2026-11-20
+updated: 2026-11-29
 tags: [index]
 ---
 
@@ -9,7 +9,7 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-11-20 | Total pages: 201
+> Last updated: 2026-11-29 | Total pages: 201
 
 ## Entities
 - [[little-talk]] — 网文写作工具集（自有项目，active）：13 个 story-* Skill + Hook 双守卫 + _tracking-state.json 千章级追踪，《散财成神》至 1210 章、《朕的2027》至 600 章双书并行，直通番茄上传与自动发布
@@ -148,7 +148,7 @@ tags: [index]
 - [[codex-ai-ppt-fangzhenyi]] — 方振义(Lester)·用 Codex 做 PPT：HTML 版 PPT（guizang-ppt-skill）八步工作流 + Image 版 PPT（GPT Image 2/Image Gen）六步工作流，对比两条 AI 做 PPT 路线，映射一堂双三角（一堂专家分享）
 - [[yitang-ai-10x-flywheel]] — 26秋马·AI十倍速成长全篇（Truman）：AI十倍速飞轮四阶段框架（启动期信心飞轮/加速期双向加强/复利期数据·Agent·团队三种复利/迁移期Y模型×双三角跨界），阶段与飞轮错配是卡点根源；11个完整案例：温童凯/张伟强/蒋之之/叶文彬/廖廖（0-1启动）、砻沣/郁金星/劉衛（互相加强）、天末/半肥猫/贺雷（封装复制）、杨晓光/花辣子米/一堂（跨界迁移）
 - [[yitang-mayi-ama-ai-hardware]] — 马易·Uppi AI语音键盘开源分享&AMA：AI硬件创业方法论（硬件三阶段技术开发/工程开发/量产生产、翻译笔+麦克风低成本原型、四大痛点验证、1000台成本账90元/台、成本五块论、华强北抄版模型「量不够不抄你」、开发周期benchmark贴牌3月/IC组装6月、Uppi单元经济299/259、碰一碰vs扫一扫步数分析）（一堂专家分享）
-- [[yitang-truman-ten-ai-tasks]] — 揭秘直播：Truman的十大AI任务（上半场任务1-5，案例开放麦）：「回不去」入门标志、场景梳理三维度、Partner磨课搭子三年演进、DeepDebug/全量复盘/Better-Skill五步法、双三角三阶段肌肉记忆、AI知识库新范式「上下文微操」（里程碑模型×上下文×拆解、文档为驱动+严格编号+清单体、里程碑串行内部并行）
+- [[yitang-truman-ten-ai-tasks]] — 揭秘直播：Truman的十大AI任务（全十关·案例开放麦，上下两场）：十项挑战基础版/挑战版定义、「回不去」入门标志与「演习场 vs 真实战场」；上排任务1-5（场景梳理三维度、Partner磨课搭子三年演进、DeepDebug/全量复盘/Better-Skill五步法、双三角三阶段肌肉记忆、AI知识库「上下文微操」）；下排任务6-10（角色三条基础原理+AI五层级+一页纸黄金文档、助理三方向+OPT五角色、分身Trumind从起名到本体树L3-L4、VibeCoding三难/三种解法/做懂读路径/四种推进范式、AI工作台四案例+「把易逝对话变成最小生产系统」、个人网站最后一公里）
 - [[ai-agent-ecosystem]] — AI Agent 生态概览：从单模型调用到多 Agent 协作 + 工具市场 + 协议层的体系
 - [[mcp-protocol]] — MCP 协议（Model Context Protocol）：Anthropic 开源的 LLM↔工具连接标准，JSON-RPC、Tools/Resources/Prompts 三原语，与 A2A 互补
 - [[llm-ready-data]] — LLM-ready 数据：无需额外清洗即可被 LLM/RAG/Agent 消费的输入格式

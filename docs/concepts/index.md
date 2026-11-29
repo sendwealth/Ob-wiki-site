@@ -63,7 +63,7 @@
 - [[superagent|SuperAgent 长时域智能体架构]]
 - [[temporal-durability-stability|Temporal 稳定性与持久性实现机制分析]]
 - [[temporal-highlights|Temporal 项目亮点分析]]
-- [[yitang-truman-ten-ai-tasks|Truman的十大AI任务（上半场任务1-5）：场景梳理·搓Partner·封装Skill·双三角·AI知识库与上下文微操]]
+- [[yitang-truman-ten-ai-tasks|Truman的十大AI任务（全十关·案例开放麦）：场景梳理·搓Partner·封装Skill·双三角·AI知识库·Agent助理·Agent分身·VibeCoding·AI工作台·个人网站]]
 - [[zed-agent-modular-design|Zed Agent 系统模块化设计分析]]
 - [[zed-documentation-system|Zed 文档管理体系]]
 - [[diary-to-book-skill|diary-to-book 技能包开发方法论（一堂·姬恒）]]
