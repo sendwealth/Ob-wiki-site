@@ -1,6 +1,6 @@
 # 概念
 
-共 101 篇。
+共 102 篇。
 
 - [[yitang-ai-10x-flywheel|26秋马：AI十倍速成长（AI十倍速飞轮）]]
 - [[a2a-protocol|A2A Protocol (Agent-to-Agent) 深度技术参考]]
@@ -71,6 +71,7 @@
 - [[gstack-browser-architecture|gstack 浏览器架构]]
 - [[yitang-voice-prompting|一堂AI口喷必修课（Live260）]]
 - [[yitang-ai-data-first-lesson|一堂AI数据第一课（Live251）— ADAPTED 6+1 模型]]
+- [[yitang-vikki-ai-climb-y-voyage|一堂Vikki：从一次大航海到10倍拉升AI能力（三关爬山×双三角重构业务×Y模型跑AI Native大航海）]]
 - [[yitang-y-model|一堂Y模型（科学理念课）]]
 - [[yitang-dual-triangle|一堂双三角（Live254）]]
 - [[yitang-scene-star-model|一堂场景STAR模型：AI场景第一课（Live262）]]
