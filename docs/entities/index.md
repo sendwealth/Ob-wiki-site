@@ -1,6 +1,6 @@
 # 实体
 
-共 98 篇。
+共 99 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -24,6 +24,7 @@
 - [[chatdev|ChatDev (DevAll)]]
 - [[claude-code-game-studios|Claude Code Game Studios — 单会话虚拟游戏工作室]]
 - [[codegraph|CodeGraph — AI 编码助手的预索引代码知识图谱]]
+- [[cowagent|CowAgent]]
 - [[crawl4ai|Crawl4AI: 开源 LLM 友好型 Web 爬虫与采集框架]]
 - [[crew-ai|CrewAI]]
 - [[dagster|Dagster]]
