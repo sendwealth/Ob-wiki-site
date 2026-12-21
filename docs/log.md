@@ -8,6 +8,9 @@ tags: [log]
 
 # Wiki Log
 
+- 2026-12-21: 新增 `entities/reef.md` — Reef：Human-Agent-Society 开源的"持续自改进 agent 基础设施"（Apache-2.0，PyPI `reef-infra`）。来源：仓库浅克隆（main@6e7e7bc，2026-12-20，只读未执行），README、`reef/README.md` 分层图、概念文档与词汇表、各 recipe 结果页一手阅读；训练、harness、部署、存储、推理评测、外围六块由只读子代理梳理，写进页面的具体断言逐条回源码抽查；PyPI 版本取自 JSON 接口，star 数因 GitHub API 限流未核实。覆盖：定位与规模（`reef/` 800 文件约 18.1 万行，测试 674 文件约 21.1 万行）；四层架构（Entry → Control → Domain → Foundation，测试强制）与七个服务；一次完整循环（调用 → 回执 → 上报 → work queue → 采样 → 训练 → 激活规则 → 换权重）；核心概念（Deployment / Scenario / Recipe / Algorithm / Record / Artifact / Commit / Component）；四个训练后端（slime、tinker、spindle_full、harness）与内置算法；harness 进化（8 个适配器、文本树禁密钥、`GET /reef/harness`、capture 代理、Harbor 评测）；存储与运维（SQLite / PostgreSQL、租约、控制租约、git-LFS / HF 版本仓库、流量拆分与回滚、沙箱、可观测、Semantic Router、12 种扩展点）；技术栈、构建与测试、9 条设计权衡、版本与各 recipe 的作者自报结果、生态关联。核心洞察：**Reef 把"agent = harness + 模型"两者都做成可版本化、可回滚的组件，学习闭环包在现有 agent 外面（只记录不训练是默认，mount recipe 才开始学）；训练从不激活版本，上线只由激活规则决定；结果页多为单次运行，Meta-Harness 没超过上游、ReasoningBank 无测量结果，均如实标注**。更新 `index.md`（+1 entity、页数 205→206）。confidence: high。
+  关联 [[reef]]、[[index]]、[[slime]]、[[agentscope]]、[[rd-agent]]、[[openevolve]]、[[deepseek-harness]]
+
 - 2026-12-21: 合并冲突解决 —— 拉取 origin/main 时 `index.md` 出现两处冲突（frontmatter `updated` 与 "Last updated / Total pages" 行：本地 2026-12-18 / 203 页 vs 远端 2026-12-13 / 205 页）。处理：日期取 2026-12-21；总页数按合并后实际文件数取 205（concepts 103 + entities 94 + comparisons 8，与条目数一致）；两侧新增条目全部保留（本地 rd-agent、agentscope；远端 yitang-vikki-ai-climb-y-voyage、yitang-ningbo-ai-digital-employee-team）。核对：`log.md` 自动合并无残留标记，远端新增 6 行全部在。confidence: high。
   关联 [[index]]、[[SCHEMA]]、[[rd-agent]]、[[agentscope]]、[[yitang-vikki-ai-climb-y-voyage]]、[[yitang-ningbo-ai-digital-employee-team]]
 

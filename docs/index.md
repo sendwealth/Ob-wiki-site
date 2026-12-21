@@ -9,9 +9,10 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-21 | Total pages: 205
+> Last updated: 2026-12-21 | Total pages: 206
 
 ## Entities
+- [[reef]] — Human-Agent-Society 开源的"持续自改进 agent 基础设施"（PyPI `reef-infra` 0.2.0，Apache-2.0）："agent = harness + 模型"，夹在 agent 与模型之间记录每次调用与反馈（回执 `x-reef-agent-record-id`），经 Inference → Sample → Train → Evaluate 四步循环训练新权重（Slime / Tinker / Spindle）或进化 harness（GEPA、Meta-Harness、ACE 等），不可变 artifact + 激活规则 + 流量拆分决定何时上线
 - [[rd-agent]] — 微软亚研开源的研发自动化 agent 框架（v1.0.0，MIT）："提出假设 → 写代码 → 执行 → 反馈 → 记录"五步循环，跑在可恢复、可回滚、可并行的 LoopBase 上；CoSTEER 代码进化器 + "组件—错误"知识图谱；场景覆盖量化因子、数据科学 / MLE-bench、论文复现、LLM 微调（FT-Dojo）、RL 后训练
 - [[agentscope]] — 阿里通义实验室开源的生产级 agent 框架（v2.0，Apache-2.0）：统一 Agent 类做 ReAct 状态机 + 工具/模型/中间件/权限/沙箱构建块 + 自带多租户 agent service（FastAPI + Web UI），覆盖会话持久化、团队协作、定时调度、IM 渠道、RAG、实时语音
 - [[little-talk]] — 网文写作工具集（自有项目，active）：13 个 story-* Skill + Hook 双守卫 + _tracking-state.json 千章级追踪，《散财成神》至 1210 章、《朕的2027》至 600 章双书并行，直通番茄上传与自动发布
