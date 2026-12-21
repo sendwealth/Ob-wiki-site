@@ -1,12 +1,15 @@
 ---
 title: Wiki Log
 created: 2026-05-04
-updated: 2026-12-13
+updated: 2026-12-21
 type: meta
 tags: [log]
 ---
 
 # Wiki Log
+
+- 2026-12-21: 合并冲突解决 —— 拉取 origin/main 时 `index.md` 出现两处冲突（frontmatter `updated` 与 "Last updated / Total pages" 行：本地 2026-12-18 / 203 页 vs 远端 2026-12-13 / 205 页）。处理：日期取 2026-12-21；总页数按合并后实际文件数取 205（concepts 103 + entities 94 + comparisons 8，与条目数一致）；两侧新增条目全部保留（本地 rd-agent、agentscope；远端 yitang-vikki-ai-climb-y-voyage、yitang-ningbo-ai-digital-employee-team）。核对：`log.md` 自动合并无残留标记，远端新增 6 行全部在。confidence: high。
+  关联 [[index]]、[[SCHEMA]]、[[rd-agent]]、[[agentscope]]、[[yitang-vikki-ai-climb-y-voyage]]、[[yitang-ningbo-ai-digital-employee-team]]
 
 - 2026-12-13: 新增 `concepts/yitang-ningbo-ai-digital-employee-team.md` + `raw/yitang/宁波-从0到1搭建AI数字员工团队-原文整理.md` — 宁波·从0到1搭建 AI 数字员工团队——像拼积木一样把团队搭起来（一堂学员直播分享+问答；讲者：2023届学员/1700+学分/非技术出身的业务侧实践者/教育培训业务）。来源：飞书 wiki（harness.js 抓取 v1zbszxgw79.feishu.cn/wiki/Oxkew5ktfiJcI9kckJTcVPyVnNd，13925字，一次通过 validate；本次仅取文字——Y模型图、画板、智能体产出截图与两个附件安装包未抓取，原文页以〔整理者注〕标位，抓取缺失的列表序号已按上下文补全）。覆盖：出发点（教育培训业务想做小红书引流，几次启动几次搁置，真动手时冒出11个问题：用户是谁/业务该怎么做/发什么/真人出镜/图文or视频/合规/怎么复制爆款/能抄什么/用户关心什么/对标账号/和谁竞争流量；转折=旧手机让AI连接+交代业务逻辑做完整调研→31万字报告：720份笔记/137个账号/319条评论/23个板块）；五块积木一卡点补一块（①平台失忆：Windows上Hermes重启后对话/Agent/上下文全丢→用YAI单点调研Partner查崩溃情形→搓技术岗Agent「Tech」查后台找根因做安全加固→固化成Skill每次更新后重跑；②数据给不到AI、当一周传话筒→双三角里数据是AI侧最麻烦的一块+引Truman「不要让人成为AI的阻力」→数据资产管理员Agent「DAS」原文件不动只登记+统一索引+每日审计增改删→扎心发现「索引是真的但AI不会自动加载」→三层按需分配：必知必会一页纸写进常驻记忆（幻觉率大幅降低）/岗位知识包/统一索引清单按权限读原文，后续补权限分层+图片审计+向量检索；③本地没有的数据：用YAI调研两次发现又是搬运工、浏览器指挥Partner低效不稳定「Partner是给人用的不是给AI用的」→参照YAI单点调研Partner+OSCAR模型自搓单点调研Agent目标七成→内部有查索引/内部没有交调研员，体会「AI和AI之间交流更高效丝滑」；④手机APP抓不到：AI连旧手机遇输入法等问题→把手机型号与系统版本发给AI先调研手机再做使用手册→首次产出很散但验证「人一条条看的信息AI能拿回来」；⑤调研Agent不懂运营：搓运营Agent「Sisi」先判断找哪些数据/去哪看/找什么账号比/哪些热闹却答不了问题→拆题交调研员取证→审材料缺哪块再补→小红书调研闭环）；穷尽式调研本质（围绕一个业务的具体决策，找出一旦漏掉就可能做错选择的关键信息，再提出优化决策结果的假设和模型；四要素=有业务有产品/有明确目标/找出关键信息/提出假设和模型，基本符合Y模型）；积木观（「为什么别人的AI干那么多事而我的AI像个玩具」——坚持用坚持搭；日常三动作：开源模型让AI装试留删/插件介绍扔给AI讲贴合度/散步想还能怎么解决再让AI做）；彩蛋（五步法智能体搓两个月：先调研再分析、不拍脑袋不圆场、集成ROI；本质洞察智能体：眼下真正要解决的是什么/哪几个因素一变结果才变）；问答（索引不自动加载的根因=各平台优先自家方案→统一平台把Codex打包成agent「劳务外包进公司按制度执行」+两个角色DAS/CHO三个动作（审计更新索引/写进配置文件必须先查索引/专项文档做专用工具包且不让CHO直接动手以统一版本管理）；交接=router只管流程定标准盯进度验收不干活、worker按标准干，验收必须外部化三要求（完全独立是自家人/只做编排上下文干净/换模型）+GEV门控代价是低效循环，DeepSeek Harness传任务包工作标准vs Hermes传任务看板；审计=新增更新登记+无效失效标注、不推给所有agent建入索引自己查；隔离=敏感岗位只配本地算力/工作区分开/审计管理员只许本地算力；memory约2000–2200字vs agents.md约22K、写进设定文件只是原则说明要进长期记忆才当规则；调研查够了靠底层框架、标准由人定「人只干三件事给目标定标准验收，AI是运动员不是裁判员」、先带AI做一次最佳实践再写成可量化标准清单、手机端要求模拟人工操作别查后台否则封号；换业务=先判断信息在不在网上、抓不回就线下/访谈「调研不是唯一获取信息的手段」、骨架沿用角色+记忆+核验规则只重做采集入口、单次调研2–3天约30元；公司内多人用=先分清不想用/不好用/没入口、培训+调优比产品重要、先接飞书bot验证爱用再做工作台）。核心洞察：**这套团队不是设计出来的是逼出来的——每次人发现自己成了AI的阻力（传话筒/搬运工/刷手机的人）就补一块积木；数据靠「分层常驻+索引拉取」而非全量推送，协作靠「判断与取证分离、router与worker分离、验收外部化」；穷尽式调研=围绕具体决策用大量事实撑住假设与模型，本质是Y模型**。更新 `index.md`（+1 concept、+1 raw、页数 203→205，沿用 2026-12-06 的计数口径）。confidence: high。
 
@@ -778,3 +781,21 @@ tags: [log]
 - **内容**: 13 页补齐 title/created/updated/type/tags（created 取 git 首次提交日期，updated=2026-11-20，type=concept）。新建 mcp-protocol（7 处引用，基于通用知识，confidence: medium），index 总页数 199→200。断链处理：改指向已有页 17 处（探真产品设计→tanzhen×5、truthverifier→tanzhen×2、Fiverr/Snopes/Full Fact/NewsGuard/X社区笔记/中国辟谣平台→对应实体页、🏠 Wiki Index→index、Multica→multica、llama.cpp→llama-cpp、ai-agent→ai-agent-ecosystem、ai-coding-agents→ai-agent-ecosystem、claude-code→claude-code-workflow、mcp-server-patterns→mcp-protocol）；改普通文本 12 处（PolitiFact、T-MAC、ollama×2、aisuite、mcp-native、skill-system、prompt-engineering、wechat-ai-writer-pipeline×2、yitang-key-assumption、openbb-api-mcp-setup、durable-execution-for-agents）
 - **来源**: 本地扫描脚本 + git log --follow（Linger 工作区）
 - **关联**: [[index]], [[SCHEMA]], [[mcp-protocol]]
+
+---
+
+## 2026-12-18 · agentscope
+
+- **新增**: `entities/agentscope.md` — AgentScope 2.0 深度解析（阿里通义实验室 SysML 团队开源的生产级 agent 框架，Apache-2.0）
+- **摘要**: 统一 `Agent` 类做 ReAct 状态机（`_next_action` → Exit / Reasoning / Acting），HITL 靠"挂起回复 + 带事件续跑"实现而非阻塞协程；权限 5 种模式 × 4 种行为，判定顺序为 deny 规则 → ask 规则 → 工具自检 → 只读放行 → allow 规则 → 兜底 ASK，BYPASS 明确不保证安全；Python 工具 / MCP / 技能统一进 Toolkit 并按工具组管理；上下文压缩为 5 字段结构化摘要；agent service（FastAPI `create_app`）含 20 组路由、15 张 SQL 表、Redis / SQL 存储、消息总线、APScheduler 单节点定时 + 跨进程唤醒、IM 渠道、RAG、团队管线与 SOP。规模：src 554 文件约 16 万行（app 层 6.9 万），测试 275 文件约 23 万行；PyPI 2.0.13（2026-12-08）
+- **来源**: agentscope-ai/agentscope 源码浅克隆（commit 69afb93），https://github.com/agentscope-ai/agentscope ，https://docs.agentscope.io/ ，https://arxiv.org/abs/2508.16279
+- **关联**: [[agentscope]], [[agno]], [[adk-python]], [[auto-gen]], [[crew-ai]], [[mcp-protocol]], [[a2a-protocol]], [[temporal]], [[polos]], [[ai-agent-ecosystem]]
+
+---
+
+## 2026-12-18 · rd-agent
+
+- **新增**: `entities/rd-agent.md` — RD-Agent 1.0.0 深度解析（微软亚研 MSRA-MIIC 开源的研发自动化 agent 框架，MIT）
+- **摘要**: 把数据驱动研发抽象为"R 提出假设 → D 实现并执行 → 反馈"的循环；`LoopBase` 用元类按方法定义顺序收集 steps，每步成功后把整个 loop 实例落成带 HMAC-SHA256 签名的 pickle 快照，支持恢复、回滚（`withdraw_loop`）和多 loop 并行，但 `feedback` 与 `record` 两步强制串行；通用 `RDLoop` 五步为 direct_exp_gen → coding → running → feedback → record；`Trace` 是实验组成的 DAG 而非线性历史；`CoSTEER` 代码进化器先查知识库再多进程写代码，V2 知识库是"组件—错误"无向图，知识抽取靠 LLM；`CachedRunner` 按任务描述 md5 缓存运行结果。场景：量化（Qlib）、数据科学 / Kaggle / MLE-bench、论文复现、LLM 微调 FT-Dojo（6 领域 19 个 benchmark，LLaMA-Factory + OpenCompass）、Agent² RL-Bench，以及用自家框架修 ruff / mypy 的 CI loop。规模：src 534 文件约 6.6 万行，测试仅 36 文件 0.7 万行（覆盖率门槛 20%）；PyPI 1.0.0（2026-09-23）
+- **来源**: microsoft/RD-Agent 源码浅克隆（main@484776c），https://github.com/microsoft/RD-Agent ，https://rdagent.readthedocs.io/ ，https://arxiv.org/abs/2505.14738
+- **关联**: [[rd-agent]], [[agentscope]], [[openevolve]], [[lm-evaluation-harness]], [[slime]], [[langchain]], [[prefect]], [[mlflow]], [[ai-agent-ecosystem]]
