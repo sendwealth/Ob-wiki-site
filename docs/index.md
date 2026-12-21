@@ -9,9 +9,10 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-21 | Total pages: 210
+> Last updated: 2026-12-21 | Total pages: 211
 
 ## Entities
+- [[sia]] — Hexo 开源的"自改进 AI"框架（PyPI 包名 sia-agent，0.6.0，MIT，论文 arXiv:2605.27276 的官方实现）：一个固定的 meta / feedback agent（默认 Claude Haiku）反复重写一个任务专用 agent 的代码和提示词，每代"跑目标 agent → evaluate.py 打分 → 写 context.md → 反馈 agent 重写出下一代"，每代只有一个候选；`--focus weights` 时改为生成 train.py，经 tinker-cookbook 做 RL 调权重；内置 4 个任务（GPQA、LawBench 等），可从 MLE-Bench 比赛导入；默认 `--sandbox none` 不隔离，meta agent 用 bypassPermissions；只有 7,000 多行 Python，2026-08 之后没有更新
 - [[cowagent]] — zhayujie 开源的"个人 AI agent 与 Agent Harness"（v2.3.1，MIT，前身 chatgpt-on-wechat）：单进程多线程把 Web 控制台和微信、企微、飞书、钉钉等 12 种渠道接进来，跑一个带 32 个内置工具、MCP、技能、三层记忆（上下文 → 当日记忆 → MEMORY.md，每晚 Deep Dream 蒸馏）、知识库和自进化的 agent；可组多 agent 团队（消息开头的 @名字交接），并把 Claude Code、Codex 等经 ACP 接成队友；权限三档是参数级检查，OS 沙箱（Seatbelt / bubblewrap）默认关闭，没有 config.json 的部署会落到 full-access；云端客户端默认不启动；另有 Electron 桌面端与 React Native 移动端（手机上可本地跑内核）
 - [[openrsi]] — Frontis AI 开源的递归自改进研究计划（代码、权重、数据均为 CC BY-NC 4.0，仅 EDL 原创代码为 MIT；OpenMLE 与 EDL 被 ICLR 2027 接收）：Meta-Agent =（Meta-Model + Agent Harness）× Discovery Harness，用 5,758 个 Kaggle 任务和 GLM-4.7 轨迹做 SFT，再用沙箱执行分数做 GSPO 强化学习，训出会做 Draft / Improve / Debug / Crossover 进化搜索的 Frontis-MA1（30B / 35B，Qwen3 基座）；测试时在 OpenMLE-Evo（内嵌 Meta aira-dojo）里跑搜索，作者自报 MLE-Bench Lite 22 题获奖率 39.39% → 60.61%，Evo-Max 下 71.21%；EDL 另起一套按证据选下一步的发现循环
 - [[agentteams]] — AgentScope 团队开源的"协作式多 agent 运行时平台"（v1.3.0，Apache-2.0，前身 HiClaw）：Go 写的 Kubernetes operator 编排 Manager 与多个 Worker 容器，Worker 里跑现成的个人助理运行时（QwenPaw、Hermes、DeepSeek Harness、OpenHuman、Codex），六种 CRD（Worker / Team / Human / Manager / Loop / ModelAccessTable）；人和 agent 在 Matrix 房间里协作，真实密钥留在 Higress AI 网关，MinIO 做共享文件

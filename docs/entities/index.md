@@ -1,6 +1,6 @@
 # 实体
 
-共 99 篇。
+共 100 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -77,6 +77,7 @@
 - [[rd-agent|RD-Agent]]
 - [[reef|Reef]]
 - [[ruflo|Ruflo — Multi-Agent AI Orchestration Platform]]
+- [[sia|SIA (Self-Improving AI)]]
 - [[scrapegraph|ScrapeGraphAI: 基于 LangChain 的 LLM 驱动爬虫流水线]]
 - [[slack|Slack 深度研究笔记]]
 - [[snopes|Snopes]]
