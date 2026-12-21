@@ -1,6 +1,6 @@
 # 实体
 
-共 96 篇。
+共 97 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -8,6 +8,7 @@
 - [[agno-demo-os|AgentOS Demo (agno-demo-os)]]
 - [[agentscope|AgentScope]]
 - [[agentspace|AgentSpace]]
+- [[agentteams|AgentTeams]]
 - [[agno|Agno]]
 - [[agno-docs-site|Agno Docs Site (agno-agi/docs)]]
 - [[apache-airflow|Apache Airflow]]
