@@ -1,6 +1,6 @@
 # 实体
 
-共 95 篇。
+共 96 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -70,6 +70,7 @@
 - [[orloj|Orloj]]
 - [[polos|Polos]]
 - [[prefect|Prefect]]
+- [[qwenpaw|QwenPaw]]
 - [[rd-agent|RD-Agent]]
 - [[reef|Reef]]
 - [[ruflo|Ruflo — Multi-Agent AI Orchestration Platform]]
