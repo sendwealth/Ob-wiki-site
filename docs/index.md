@@ -9,9 +9,10 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-21 | Total pages: 208
+> Last updated: 2026-12-21 | Total pages: 209
 
 ## Entities
+- [[openrsi]] — Frontis AI 开源的递归自改进研究计划（代码、权重、数据均为 CC BY-NC 4.0，仅 EDL 原创代码为 MIT；OpenMLE 与 EDL 被 ICLR 2027 接收）：Meta-Agent =（Meta-Model + Agent Harness）× Discovery Harness，用 5,758 个 Kaggle 任务和 GLM-4.7 轨迹做 SFT，再用沙箱执行分数做 GSPO 强化学习，训出会做 Draft / Improve / Debug / Crossover 进化搜索的 Frontis-MA1（30B / 35B，Qwen3 基座）；测试时在 OpenMLE-Evo（内嵌 Meta aira-dojo）里跑搜索，作者自报 MLE-Bench Lite 22 题获奖率 39.39% → 60.61%，Evo-Max 下 71.21%；EDL 另起一套按证据选下一步的发现循环
 - [[agentteams]] — AgentScope 团队开源的"协作式多 agent 运行时平台"（v1.3.0，Apache-2.0，前身 HiClaw）：Go 写的 Kubernetes operator 编排 Manager 与多个 Worker 容器，Worker 里跑现成的个人助理运行时（QwenPaw、Hermes、DeepSeek Harness、OpenHuman、Codex），六种 CRD（Worker / Team / Human / Manager / Loop / ModelAccessTable）；人和 agent 在 Matrix 房间里协作，真实密钥留在 Higress AI 网关，MinIO 做共享文件
 - [[qwenpaw]] — AgentScope 团队开源的"个人 AI 助理工作站"（PyPI 2.3.1，Apache-2.0，前身 CoPaw）：Python 后端 + React 控制台 + Textual TUI + Tauri 桌面端，`QwenPawAgent` 直接继承 AgentScope 的 Agent，经 18 个渠道插件接入钉钉 / 飞书 / 微信 / Discord 等 IM，靠 Skill（内置 16 个）与 19 种插件注册点扩展；五层安全（Seatbelt / bwrap / Landlock / AppContainer 沙箱、Tool Guard、File Guard、Skill Scanner、Access Policy）；人格与技能元数据沿袭 OpenClaw 约定
 - [[reef]] — Human-Agent-Society 开源的"持续自改进 agent 基础设施"（PyPI `reef-infra` 0.2.0，Apache-2.0）："agent = harness + 模型"，夹在 agent 与模型之间记录每次调用与反馈（回执 `x-reef-agent-record-id`），经 Inference → Sample → Train → Evaluate 四步循环训练新权重（Slime / Tinker / Spindle）或进化 harness（GEPA、Meta-Harness、ACE 等），不可变 artifact + 激活规则 + 流量拆分决定何时上线

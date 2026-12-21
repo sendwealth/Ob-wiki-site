@@ -1,6 +1,6 @@
 # 实体
 
-共 97 篇。
+共 98 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -66,6 +66,7 @@
 - [[openevolve|OpenEvolve]]
 - [[opengeni|OpenGeni]]
 - [[openmontage|OpenMontage]]
+- [[openrsi|OpenRSI]]
 - [[openshell|OpenShell]]
 - [[openworker|OpenWorker]]
 - [[orloj|Orloj]]
