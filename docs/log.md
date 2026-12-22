@@ -1,12 +1,15 @@
 ---
 title: Wiki Log
 created: 2026-05-04
-updated: 2026-12-21
+updated: 2026-12-22
 type: meta
 tags: [log]
 ---
 
 # Wiki Log
+
+- 2026-12-22: 新增 `entities/rllm.md` — rLLM：伯克利 Sky Computing Lab 开源的 agentic RL 训练与评测框架（Apache-2.0，没有发布到 PyPI，只能从 git 安装，`pyproject` 版本 0.3.0.pre）。来源：仓库浅克隆（main@61cbf29，2026-12-17，只读未执行），README、pyproject、LICENSE、Dockerfile、CI 配置和模型网关的 README 一手阅读；docs 下 core-concepts 的 tasks、episodes-trajectories-steps、harnesses、sandbox、training、cli-and-ui 和 backends 的 comparison 逐篇亲读；两个注册表 JSON、训练算法的配置类、统一训练器、CLI 命令表、hooks 的隧道逻辑、harness 的启动命令、网关的中间件与数据模型逐文件核对；harness 接入与网关、训练器与算法与评测、沙箱与引擎与数据与 CI 三块由只读子代理梳理，写进页面的断言逐条回源码抽查；star、fork、创建时间取自 shields.io 徽章的约数，tag 用 `git ls-remote` 查远端，PyPI 用其 JSON 接口确认没有 rllm。覆盖：定位与规模（`rllm/` 289 个 Python 文件 62,159 行）；整体架构与一次训练循环的六步；12 个现成 harness 及各自的免审批方式，轨迹由网关重建而不是解析日志；Harbor 兼容的两种任务形态、验证器的四种声明、奖励文件的查找顺序、oracle 冒烟测试、可选的用户隔离；四种沙箱后端、快照与预热队列；verl、Tinker、Fireworks 三个训练后端、五个优势估计器、蒸馏与 SFT；66 个数据集的构成、评测命令、"评测到筛选到 SFT"的回流；安全模型；项目结构、技术栈、构建与使用、8 条设计权衡、生态关联。核对中改正了三处：昨天扩展版调研报告里写的"rLLM 没有 git tag"是浅克隆造成的误判，远端其实有 4 个 tag，报告已改正；`rllm train` 命令行把后端写死成 Tinker，README 的"一个旗标切后端"在命令行上不成立；`gateway_api_key` 注释里设想的"公网网关只下发令牌"在仓库里没有任何实现。核心洞察：**rLLM 把"不改 agent 代码也能拿到 token 级训练数据"做实了，靠的是两件事：模型网关按会话路由并在中间件里注入 logprobs，以及把训练用的 Step 从网关 trace 重建而不是去解析各家 CLI 的日志；它的任务模型（纯数据的 Task、Harbor 兼容的两种形态、统一的 Runner、跟着数据集走的验证器）是可以直接借用的接口设计。它的默认值面向可信研究环境：所有 CLI harness 以自动确认的模式启动，Docker 沙箱不断网、不设限额，网关没有鉴权、选远程沙箱时还会自动开公网隧道，真实的 provider key 被传进沙箱**。更新 `index.md`（+1 entity、页数 211→212）。confidence: high。
+  关联 [[rllm]]、[[index]]、[[slime]]、[[reef]]、[[sia]]、[[openrsi]]、[[claude-code-execution-security]]
 
 - 2026-12-21: 新增 `entities/sia.md` — SIA (Self-Improving AI)：Hexo 开源的"自改进 AI"框架（MIT，PyPI 包名 sia-agent，论文《SIA: Self Improving AI with Harness & Weight Updates》的官方实现）。来源：仓库浅克隆（main@7fd04d0，2026-08-26，只读未执行），README、SECURITY、pyproject，以及 docs 下的 configuration、architecture、evaluator_design 一手阅读；orchestrator、cli、config、run_setup、layout、context_manager、agent_reference 和各任务评测器的关键段落逐文件亲读；任务与评测、提示词与 agent 实现与配置、测试与控制台与 CI 三块由只读子代理梳理，写进页面的断言逐条回源码抽查；PyPI 发布历史与 arXiv 摘要取自各自接口，star 与 fork 数取自 shields.io 徽章的约数（GitHub API 限流）。覆盖：定位与规模（61 个 Python 文件 9,514 行）；三个角色与一次运行的六步流程；两种改进焦点（harness 与 weights，后者绑定 tinker-cookbook、Tinker 和 Modal）；提示词里的硬规矩；四个内置任务与评测契约（GPQA 评测器不罚缺失答案，spaceship-titanic 没有 evaluate.py）；安全模型（默认不沙箱、继承环境变量、bypassPermissions）；profile 与 provider；项目结构、技术栈、构建与使用、8 条设计权衡、版本与路线、论文与 README 两种口径的结果、生态关联。写作中改掉自己的一处数错（6 月初发布的是四个版本，不是五个）。核心洞察：**SIA 是"agent 改进 agent"这条路线里小而完整的样本：改进者固定，被改进者是一段普通脚本，循环的信号全靠 evaluate.py 写出的 results.json，所以评测器就是任务规格；它的文档对这一点认识清醒，自带的 GPQA 评测器却不罚缺失答案，提醒使用者先审评测器再跑循环；默认配置面向可信研究环境；README 的"对基线"数字与论文摘要的"对此前 SOTA"数字口径不同，页面上分开列**。更新 `index.md`（+1 entity、页数 210→211）。confidence: high。
   关联 [[sia]]、[[index]]、[[rd-agent]]、[[openevolve]]、[[openrsi]]、[[reef]]、[[claude-code-execution-security]]

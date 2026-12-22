@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 created: 2026-05-04
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [index]
 ---
 
@@ -9,9 +9,10 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-21 | Total pages: 211
+> Last updated: 2026-12-22 | Total pages: 212
 
 ## Entities
+- [[rllm]] — 伯克利 Sky Computing Lab 开源的 agentic RL 训练与评测框架（Apache-2.0，没有发布到 PyPI，只能从 git 安装，版本 0.3.0.pre）：把 Claude Code、Codex 等 12 个现成 harness 原样跑进沙箱，一个模型网关在不改 agent 代码的前提下记下每次调用的 token id 和 logprob，轨迹由网关的调用记录重建而不是解析日志；按 {task_id}:{name} 分组后用 GRPO 等算法更新权重，只在模型输出的 token 上算损失；任务模型与 Harbor 兼容（"行加共享验证器"和"每目录一个任务"两种形态，统一的 Runner，验证器跟着数据集走）；内置 66 个数据集、四种沙箱后端（快照加预热队列）、verl / Tinker / Fireworks 三个训练后端，另有 SFT、on-policy 蒸馏和"评测 → 筛选 → SFT"回流；命令行 `rllm train` 只走 Tinker；默认值面向可信研究环境（harness 全部免审批、Docker 沙箱不断网、网关没有鉴权且选远程沙箱时会自动开公网隧道、真实的 key 进沙箱）
 - [[sia]] — Hexo 开源的"自改进 AI"框架（PyPI 包名 sia-agent，0.6.0，MIT，论文 arXiv:2605.27276 的官方实现）：一个固定的 meta / feedback agent（默认 Claude Haiku）反复重写一个任务专用 agent 的代码和提示词，每代"跑目标 agent → evaluate.py 打分 → 写 context.md → 反馈 agent 重写出下一代"，每代只有一个候选；`--focus weights` 时改为生成 train.py，经 tinker-cookbook 做 RL 调权重；内置 4 个任务（GPQA、LawBench 等），可从 MLE-Bench 比赛导入；默认 `--sandbox none` 不隔离，meta agent 用 bypassPermissions；只有 7,000 多行 Python，2026-08 之后没有更新
 - [[cowagent]] — zhayujie 开源的"个人 AI agent 与 Agent Harness"（v2.3.1，MIT，前身 chatgpt-on-wechat）：单进程多线程把 Web 控制台和微信、企微、飞书、钉钉等 12 种渠道接进来，跑一个带 32 个内置工具、MCP、技能、三层记忆（上下文 → 当日记忆 → MEMORY.md，每晚 Deep Dream 蒸馏）、知识库和自进化的 agent；可组多 agent 团队（消息开头的 @名字交接），并把 Claude Code、Codex 等经 ACP 接成队友；权限三档是参数级检查，OS 沙箱（Seatbelt / bubblewrap）默认关闭，没有 config.json 的部署会落到 full-access；云端客户端默认不启动；另有 Electron 桌面端与 React Native 移动端（手机上可本地跑内核）
 - [[openrsi]] — Frontis AI 开源的递归自改进研究计划（代码、权重、数据均为 CC BY-NC 4.0，仅 EDL 原创代码为 MIT；OpenMLE 与 EDL 被 ICLR 2027 接收）：Meta-Agent =（Meta-Model + Agent Harness）× Discovery Harness，用 5,758 个 Kaggle 任务和 GLM-4.7 轨迹做 SFT，再用沙箱执行分数做 GSPO 强化学习，训出会做 Draft / Improve / Debug / Crossover 进化搜索的 Frontis-MA1（30B / 35B，Qwen3 基座）；测试时在 OpenMLE-Evo（内嵌 Meta aira-dojo）里跑搜索，作者自报 MLE-Bench Lite 22 题获奖率 39.39% → 60.61%，Evo-Max 下 71.21%；EDL 另起一套按证据选下一步的发现循环

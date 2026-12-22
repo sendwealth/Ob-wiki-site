@@ -1,6 +1,6 @@
 # 实体
 
-共 100 篇。
+共 101 篇。
 
 - [[agency-agents|Agency Agents (The Agency)]]
 - [[agent-sandbox|Agent Sandbox (kubernetes-sigs)]]
@@ -99,6 +99,7 @@
 - [[little-talk|little-talk 网文写作工具集]]
 - [[llama-cpp|llama.cpp]]
 - [[n8n|n8n]]
+- [[rllm|rLLM]]
 - [[slime|slime]]
 - [[china-rumor-platform|中国辟谣平台]]
 - [[tanzhen|探真产品设计]]
