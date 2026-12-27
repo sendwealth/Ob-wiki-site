@@ -1,6 +1,6 @@
 # 概念
 
-共 103 篇。
+共 104 篇。
 
 - [[yitang-ai-10x-flywheel|26秋马：AI十倍速成长（AI十倍速飞轮）]]
 - [[a2a-protocol|A2A Protocol (Agent-to-Agent) 深度技术参考]]
@@ -77,6 +77,7 @@
 - [[yitang-scene-star-model|一堂场景STAR模型：AI场景第一课（Live262）]]
 - [[yitang-weekly-review-2026w23|一堂学习周总结（2026W23）：方法论先行·人在环·显性化·先调研再开枪]]
 - [[yitang-ningbo-ai-digital-employee-team|一堂宁波：从0到1搭建 AI 数字员工团队（五块积木×穷尽式调研×Agent 协作问答）]]
+- [[yitang-songzijun-sales-agent|一堂宋子军：从 0 到 1 搭建销售智能体（销售九阶段×双三角×Skill/Agent 工程化）]]
 - [[yitang-cd-loop|一堂落地之夜第255场：业务公式 × 转化率（C×D）实战循环]]
 - [[yitang-advanced-modeling|一堂高阶建模第一课（Live253）]]
 - [[yitang-business-formula|业务公式拆解方法（一堂·孔源）]]

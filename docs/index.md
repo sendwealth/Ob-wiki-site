@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 created: 2026-05-04
-updated: 2026-12-22
+updated: 2026-12-27
 tags: [index]
 ---
 
@@ -9,7 +9,7 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-22 | Total pages: 212
+> Last updated: 2026-12-27 | Total pages: 214
 
 ## Entities
 - [[rllm]] — 伯克利 Sky Computing Lab 开源的 agentic RL 训练与评测框架（Apache-2.0，没有发布到 PyPI，只能从 git 安装，版本 0.3.0.pre）：把 Claude Code、Codex 等 12 个现成 harness 原样跑进沙箱，一个模型网关在不改 agent 代码的前提下记下每次调用的 token id 和 logprob，轨迹由网关的调用记录重建而不是解析日志；按 {task_id}:{name} 分组后用 GRPO 等算法更新权重，只在模型输出的 token 上算损失；任务模型与 Harbor 兼容（"行加共享验证器"和"每目录一个任务"两种形态，统一的 Runner，验证器跟着数据集走）；内置 66 个数据集、四种沙箱后端（快照加预热队列）、verl / Tinker / Fireworks 三个训练后端，另有 SFT、on-policy 蒸馏和"评测 → 筛选 → SFT"回流；命令行 `rllm train` 只走 Tinker；默认值面向可信研究环境（harness 全部免审批、Docker 沙箱不断网、网关没有鉴权且选远程沙箱时会自动开公网隧道、真实的 key 进沙箱）
@@ -160,6 +160,7 @@ tags: [index]
 - [[yitang-truman-ten-ai-tasks]] — 揭秘直播：Truman的十大AI任务（全十关·案例开放麦，上下两场）：十项挑战基础版/挑战版定义、「回不去」入门标志与「演习场 vs 真实战场」；上排任务1-5（场景梳理三维度、Partner磨课搭子三年演进、DeepDebug/全量复盘/Better-Skill五步法、双三角三阶段肌肉记忆、AI知识库「上下文微操」）；下排任务6-10（角色三条基础原理+AI五层级+一页纸黄金文档、助理三方向+OPT五角色、分身Trumind从起名到本体树L3-L4、VibeCoding三难/三种解法/做懂读路径/四种推进范式、AI工作台四案例+「把易逝对话变成最小生产系统」、个人网站最后一公里）
 - [[yitang-vikki-ai-climb-y-voyage]] — 一堂Vikki（张漫）：从一次大航海到10倍拉升AI能力——AI爬山三关（心态问题驱动子弹库/场景三次没过迭代/体系认知·工具·协作三层）、双三角重构业务做V-Work（数据护城河+清洗拆分沉淀+8000次测试）、Y模型五步跑AI Native大航海+组织配套成本论（一堂专家分享）
 - [[yitang-ningbo-ai-digital-employee-team]] — 一堂宁波：从0到1搭建AI数字员工团队——像拼积木一样把团队搭起来（五块积木一卡点补一块：Hermes失忆→技术Agent Tech+安全加固Skill、数据给不到AI→数据资产管理员DAS三层按需分配（必知必会一页纸/岗位知识包/统一索引）、外部数据→自搓单点调研Agent、手机APP→旧手机+AI操作、不懂运营→运营Agent Sisi；穷尽式调研四要素=Y模型、31万字小红书报告；问答：统一平台/router与worker分离+验收外部化/索引拉取不推送/敏感数据只走本地算力/人只做给目标定标准验收/单次调研约30元；彩蛋五步法&本质洞察两个开源智能体）（一堂专家分享）
+- [[yitang-songzijun-sales-agent]] — 一堂宋子军：从0到1搭建销售智能体——销售九阶段（找客户→判资格→破冰→挖需求→找决策链→给方案→报价谈判→签约回款→交付续费增购）×七方相关方矩阵（老板/总监/销售/CRM/智能体/制度/激励）、AI三角七件必知必会（大语言模型/提示词十问/知识库五问/搜索引擎/MCP 9→6/Skills/智能体ReAct循环）、落地三步（做加法拆到九阶段×九要素SOP表→做减法只做最痛切片→工程化）、Skill五判据五排除+六要素+9条反模式、Agent=Model+Harness四判据四红线+五要素+9条反模式、Skills or Agent六条判定与四条升级触发、「确定性骨架+Agent节点」、FDE/OPT只做上层整合；开源skill-engineering/agent-engineering两个Skill包（一堂专家分享，大航海0292号案主）
 - [[ai-agent-ecosystem]] — AI Agent 生态概览：从单模型调用到多 Agent 协作 + 工具市场 + 协议层的体系
 - [[mcp-protocol]] — MCP 协议（Model Context Protocol）：Anthropic 开源的 LLM↔工具连接标准，JSON-RPC、Tools/Resources/Prompts 三原语，与 A2A 互补
 - [[llm-ready-data]] — LLM-ready 数据：无需额外清洗即可被 LLM/RAG/Agent 消费的输入格式
@@ -264,4 +265,5 @@ tags: [index]
 - raw/yitang/Truman十大AI任务-原文整理.md
 - raw/yitang/Vikki-从一次大航海到10倍拉升AI能力-原文整理.md
 - raw/yitang/宁波-从0到1搭建AI数字员工团队-原文整理.md
+- raw/yitang/宋子军-从0到1搭建销售智能体-原文整理.md
 
