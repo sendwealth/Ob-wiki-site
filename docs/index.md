@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 created: 2026-05-04
-updated: 2026-12-27
+updated: 2026-12-28
 tags: [index]
 ---
 
@@ -9,7 +9,7 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-27 | Total pages: 214
+> Last updated: 2026-12-28 | Total pages: 214
 
 ## Entities
 - [[rllm]] — 伯克利 Sky Computing Lab 开源的 agentic RL 训练与评测框架（Apache-2.0，没有发布到 PyPI，只能从 git 安装，版本 0.3.0.pre）：把 Claude Code、Codex 等 12 个现成 harness 原样跑进沙箱，一个模型网关在不改 agent 代码的前提下记下每次调用的 token id 和 logprob，轨迹由网关的调用记录重建而不是解析日志；按 {task_id}:{name} 分组后用 GRPO 等算法更新权重，只在模型输出的 token 上算损失；任务模型与 Harbor 兼容（"行加共享验证器"和"每目录一个任务"两种形态，统一的 Runner，验证器跟着数据集走）；内置 66 个数据集、四种沙箱后端（快照加预热队列）、verl / Tinker / Fireworks 三个训练后端，另有 SFT、on-policy 蒸馏和"评测 → 筛选 → SFT"回流；命令行 `rllm train` 只走 Tinker；默认值面向可信研究环境（harness 全部免审批、Docker 沙箱不断网、网关没有鉴权且选远程沙箱时会自动开公网隧道、真实的 key 进沙箱）
@@ -161,6 +161,7 @@ tags: [index]
 - [[yitang-vikki-ai-climb-y-voyage]] — 一堂Vikki（张漫）：从一次大航海到10倍拉升AI能力——AI爬山三关（心态问题驱动子弹库/场景三次没过迭代/体系认知·工具·协作三层）、双三角重构业务做V-Work（数据护城河+清洗拆分沉淀+8000次测试）、Y模型五步跑AI Native大航海+组织配套成本论（一堂专家分享）
 - [[yitang-ningbo-ai-digital-employee-team]] — 一堂宁波：从0到1搭建AI数字员工团队——像拼积木一样把团队搭起来（五块积木一卡点补一块：Hermes失忆→技术Agent Tech+安全加固Skill、数据给不到AI→数据资产管理员DAS三层按需分配（必知必会一页纸/岗位知识包/统一索引）、外部数据→自搓单点调研Agent、手机APP→旧手机+AI操作、不懂运营→运营Agent Sisi；穷尽式调研四要素=Y模型、31万字小红书报告；问答：统一平台/router与worker分离+验收外部化/索引拉取不推送/敏感数据只走本地算力/人只做给目标定标准验收/单次调研约30元；彩蛋五步法&本质洞察两个开源智能体）（一堂专家分享）
 - [[yitang-songzijun-sales-agent]] — 一堂宋子军：从0到1搭建销售智能体——销售九阶段（找客户→判资格→破冰→挖需求→找决策链→给方案→报价谈判→签约回款→交付续费增购）×七方相关方矩阵（老板/总监/销售/CRM/智能体/制度/激励）、AI三角七件必知必会（大语言模型/提示词十问/知识库五问/搜索引擎/MCP 9→6/Skills/智能体ReAct循环）、落地三步（做加法拆到九阶段×九要素SOP表→做减法只做最痛切片→工程化）、Skill五判据五排除+六要素+9条反模式、Agent=Model+Harness四判据四红线+五要素+9条反模式、Skills or Agent六条判定与四条升级触发、「确定性骨架+Agent节点」、FDE/OPT只做上层整合；开源skill-engineering/agent-engineering两个Skill包（一堂专家分享，大航海0292号案主）
+- [[rsi-definition-and-conditions]] — RSI 的定义与成立条件：RL、R&D 与递归自进化的区别（DeepSeek 分享对话的学习笔记，出处逐条核对）：强化学习由人定学习规则、只优化行为，RSI 连"修正归纳偏置的函数"一起修正；R&D 由 AI 接管执行是中间形态，连"改什么、怎么验证"也交给系统才是 RSI；六个必要条件里，递归性和约束持续两条出自单人 Zenodo 预印本，验证独立性出自 CACM 受访者的观点，"封闭系统三条件"来自 Schaul 的立场文；2609.13406 的两个旋钮可用来判断一个方案算不算 RSI；证据面偏冷：元分析显示多轮循环平均只把答对的对数几率提高 0.35 且无加速，审计研究发现只有 22% 把完整循环重跑过两遍
 - [[ai-agent-ecosystem]] — AI Agent 生态概览：从单模型调用到多 Agent 协作 + 工具市场 + 协议层的体系
 - [[mcp-protocol]] — MCP 协议（Model Context Protocol）：Anthropic 开源的 LLM↔工具连接标准，JSON-RPC、Tools/Resources/Prompts 三原语，与 A2A 互补
 - [[llm-ready-data]] — LLM-ready 数据：无需额外清洗即可被 LLM/RAG/Agent 消费的输入格式

@@ -1,6 +1,6 @@
 # 概念
 
-共 104 篇。
+共 105 篇。
 
 - [[yitang-ai-10x-flywheel|26秋马：AI十倍速成长（AI十倍速飞轮）]]
 - [[a2a-protocol|A2A Protocol (Agent-to-Agent) 深度技术参考]]
@@ -58,6 +58,7 @@
 - [[openshell-documentation-system|OpenShell 文档管理体系]]
 - [[orloj-documentation-system|Orloj 文档管理体系]]
 - [[roi-decision-framework|ROI科学决策方法论]]
+- [[rsi-definition-and-conditions|RSI 的定义与成立条件：RL、R&D 与递归自进化的区别]]
 - [[skill-architect-methodology|Skill 架构师方法论（一堂·贾老师/子莫先生）]]
 - [[skill-self-evolution|Skill 自进化闭环：darwin-skill × skill-evolver × EmbodiSkill]]
 - [[superagent|SuperAgent 长时域智能体架构]]
