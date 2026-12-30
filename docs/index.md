@@ -9,7 +9,7 @@ tags: [index]
 
 # Wiki Index
 
-> Last updated: 2026-12-28 | Total pages: 214
+> Last updated: 2026-12-30 | Total pages: 215
 
 ## Entities
 - [[rllm]] — 伯克利 Sky Computing Lab 开源的 agentic RL 训练与评测框架（Apache-2.0，没有发布到 PyPI，只能从 git 安装，版本 0.3.0.pre）：把 Claude Code、Codex 等 12 个现成 harness 原样跑进沙箱，一个模型网关在不改 agent 代码的前提下记下每次调用的 token id 和 logprob，轨迹由网关的调用记录重建而不是解析日志；按 {task_id}:{name} 分组后用 GRPO 等算法更新权重，只在模型输出的 token 上算损失；任务模型与 Harbor 兼容（"行加共享验证器"和"每目录一个任务"两种形态，统一的 Runner，验证器跟着数据集走）；内置 66 个数据集、四种沙箱后端（快照加预热队列）、verl / Tinker / Fireworks 三个训练后端，另有 SFT、on-policy 蒸馏和"评测 → 筛选 → SFT"回流；命令行 `rllm train` 只走 Tinker；默认值面向可信研究环境（harness 全部免审批、Docker 沙箱不断网、网关没有鉴权且选远程沙箱时会自动开公网隧道、真实的 key 进沙箱）
@@ -22,6 +22,7 @@ tags: [index]
 - [[rd-agent]] — 微软亚研开源的研发自动化 agent 框架（v1.0.0，MIT）："提出假设 → 写代码 → 执行 → 反馈 → 记录"五步循环，跑在可恢复、可回滚、可并行的 LoopBase 上；CoSTEER 代码进化器 + "组件—错误"知识图谱；场景覆盖量化因子、数据科学 / MLE-bench、论文复现、LLM 微调（FT-Dojo）、RL 后训练
 - [[agentscope]] — 阿里通义实验室开源的生产级 agent 框架（v2.0，Apache-2.0）：统一 Agent 类做 ReAct 状态机 + 工具/模型/中间件/权限/沙箱构建块 + 自带多租户 agent service（FastAPI + Web UI），覆盖会话持久化、团队协作、定时调度、IM 渠道、RAG、实时语音
 - [[little-talk]] — 网文写作工具集（自有项目，active）：13 个 story-* Skill + Hook 双守卫 + _tracking-state.json 千章级追踪，《散财成神》至 1210 章、《朕的2027》至 600 章双书并行，直通番茄上传与自动发布
+- [[rokbot]] — 自研自托管多 Bot AI 工作空间（v0.3.8，AGPL-3.0 + No Claude Rider）：host kernel（turn 生命周期 + 记忆/压缩/子代理引擎 + OAuth 模型路由 12 级 fallback）与沙箱云电脑 box 分离，六端原生客户端，全自研栈（Tailcat 隧道、RBDELTA1 增量更新、@vmprint）
 - [[openevolve]] — AlphaEvolve 开源复现：LLM 变异 + MAP-Elites/岛屿进化 + 级联评估的进化式编码 agent，7.6k stars，LLM 算法发现标准基线
 - [[deepseek-harness]] — DeepSeek AI 开源 agent harness（v0.1.0-rc.5，MIT）：一切皆插件（vendored Cordis）、capability seam 三角色、事件日志唯一事实源、Web/headless/Python SDK 三形态
 - [[open-webui]] — 可扩展、功能丰富、用户友好的自托管 AI 平台（v0.10.2）：Ollama/OpenAI 兼容 API、内置 RAG、MCP/工具/自动化/频道协作

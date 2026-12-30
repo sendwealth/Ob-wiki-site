@@ -826,3 +826,10 @@ tags: [log]
 - **摘要**: 把数据驱动研发抽象为"R 提出假设 → D 实现并执行 → 反馈"的循环；`LoopBase` 用元类按方法定义顺序收集 steps，每步成功后把整个 loop 实例落成带 HMAC-SHA256 签名的 pickle 快照，支持恢复、回滚（`withdraw_loop`）和多 loop 并行，但 `feedback` 与 `record` 两步强制串行；通用 `RDLoop` 五步为 direct_exp_gen → coding → running → feedback → record；`Trace` 是实验组成的 DAG 而非线性历史；`CoSTEER` 代码进化器先查知识库再多进程写代码，V2 知识库是"组件—错误"无向图，知识抽取靠 LLM；`CachedRunner` 按任务描述 md5 缓存运行结果。场景：量化（Qlib）、数据科学 / Kaggle / MLE-bench、论文复现、LLM 微调 FT-Dojo（6 领域 19 个 benchmark，LLaMA-Factory + OpenCompass）、Agent² RL-Bench，以及用自家框架修 ruff / mypy 的 CI loop。规模：src 534 文件约 6.6 万行，测试仅 36 文件 0.7 万行（覆盖率门槛 20%）；PyPI 1.0.0（2026-09-23）
 - **来源**: microsoft/RD-Agent 源码浅克隆（main@484776c），https://github.com/microsoft/RD-Agent ，https://rdagent.readthedocs.io/ ，https://arxiv.org/abs/2505.14738
 - **关联**: [[rd-agent]], [[agentscope]], [[openevolve]], [[lm-evaluation-harness]], [[slime]], [[langchain]], [[prefect]], [[mlflow]], [[ai-agent-ecosystem]]
+
+## 2026-12-30 · rokbot
+
+- **新增**: `entities/rokbot.md` — RokBot 深度解析（自研自托管多 Bot AI 工作空间，AGPL-3.0 + No Claude Rider，v0.3.8）
+- **摘要**: 自研 cleanroom 多 Bot AI OS：控制平面 `@rokbot/host`（Node22+TS+SQLite，kernel ~3.5 万行、turn-* 全生命周期拆分 + engine 记忆/压缩/子代理/验证门 + 多级模型路由含 OAuth 与 12 级 fallback）与执行后端 `box`（沙箱 Linux 云电脑，rokbot-box/v1，1337 exec / 1339 GUI / noVNC 6080）彻底分离，从 512MB VPS 到算力池可伸缩且 Bot 可在线混用模式；六端原生客户端（React19/Electron/Compose/SwiftUI）；每 Bot 磁盘 Markdown 记忆双写 SQLite+FTS5；全自研栈（Tailcat Go 隧道、RBDELTA1 差分更新跑 Cloudflare R2、@vmprint 渲染）；混合发布（非 Apple 端 GH Actions、Apple 端本地构建合并同一 Release）
+- **来源**: 本地源码 /home/rowan/Projects/rokbot（main@f8b0e624），docs/ARCHITECTURE.md，README.md，box/PROTOCOL.md，https://rokbot.cosfoc.com
+- **关联**: [[ai-agent-ecosystem]], [[mcp-protocol]], [[agentscope]], [[agent-sandbox]], [[rd-agent]]
